@@ -481,6 +481,7 @@ def main():
 
     while True:
         iter_count += 1
+        print(iter_count)
         key = jax.random.key(random.randint(0, 10**9))
         samples_list = sample_states(
             key,
